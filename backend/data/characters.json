@@ -1,0 +1,1043 @@
+[
+  {
+    "id": 1,
+    "name": "黒崎一護",
+    "shikai": "斬月",
+    "bankai": "天鎖斬月",
+    "ability": "高速戦闘能力の強化",
+    "image": "/images/1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "朽木白哉",
+    "shikai": "千本桜",
+    "bankai": "千本桜景厳",
+    "ability": "無数の刃で広範囲を攻撃",
+    "image": "/images/2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "日番谷冬獅郎",
+    "shikai": "氷輪丸",
+    "bankai": "大紅蓮氷輪丸",
+    "ability": "氷雪による広範囲攻撃と拘束",
+    "image": "/images/3.jpg"
+  },
+  {
+    "id": 4,
+    "name": "朽木ルキア",
+    "shikai": "袖白雪",
+    "bankai": "白霞罸",
+    "ability": "零度近い冷気で対象を凍結",
+    "image": "/images/4.jpg"
+  },
+  {
+    "id": 5,
+    "name": "阿散井恋次",
+    "shikai": "蛇尾丸",
+    "bankai": "双王蛇尾丸",
+    "ability": "蛇腹剣の伸縮による広範囲斬撃",
+    "image": "/images/5.jpg"
+  },
+  {
+    "id": 6,
+    "name": "京楽春水",
+    "shikai": "花天狂骨",
+    "bankai": "花天狂骨・枯松心中",
+    "ability": "遊戯のルールに沿った多段攻撃",
+    "image": "/images/6.jpg"
+  },
+  {
+    "id": 7,
+    "name": "更木剣八",
+    "shikai": "野晒",
+    "bankai": "不明",
+    "ability": "圧倒的な膂力と破壊力",
+    "image": "/images/7.jpg"
+  },
+  {
+    "id": 8,
+    "name": "浦原喜助",
+    "shikai": "紅姫",
+    "bankai": "観音開紅姫改メ",
+    "ability": "物体や状態を『改造』する能力",
+    "image": "/images/8.jpg"
+  },
+  {
+    "id": 9,
+    "name": "涅マユリ",
+    "shikai": "疋殺地蔵",
+    "bankai": "金色疋殺地蔵",
+    "ability": "毒と改造で対象の機能を奪う",
+    "image": "/images/9.jpg"
+  },
+  {
+    "id": 10,
+    "name": "砕蜂",
+    "shikai": "雀蜂",
+    "bankai": "蜂紋華",
+    "ability": "二撃必殺の印を刻む刺突",
+    "image": "/images/10.jpg"
+  },
+  {
+    "id": 11,
+    "name": "市丸ギン",
+    "shikai": "神鎗",
+    "bankai": "神殺槍",
+    "ability": "刀身を超高速で伸縮させる突き",
+    "image": "/images/11.jpg"
+  },
+  {
+    "id": 12,
+    "name": "山本元柳斎重國",
+    "shikai": "流刃若火",
+    "bankai": "残火の太刀",
+    "ability": "最強格の炎熱を操る",
+    "image": "/images/12.jpg"
+  },
+  {
+    "id": 13,
+    "name": "石田雨竜",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "滅却師の弓による精密狙撃と支援",
+    "image": "/images/13.jpg"
+  },
+  {
+    "id": 14,
+    "name": "ユーハバッハ",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "未来改変と力の分配（ジ・オールマイティ）",
+    "image": "/images/14.jpg"
+  },
+  {
+    "id": 15,
+    "name": "ユーグラム・ハッシュヴァルト",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "『世界の不運と幸運の均衡』",
+    "image": "/images/15.jpg"
+  },
+  {
+    "id": 16,
+    "name": "ウルキオラ・シファー",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "高速再生と雷槍による貫通攻撃",
+    "image": "/images/16.jpg"
+  },
+  {
+    "id": 17,
+    "name": "グリムジョー・ジャガージャック",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "鋭い爪と高速機動での近接戦闘",
+    "image": "/images/17.jpg"
+  },
+  {
+    "id": 18,
+    "name": "ティア・ハリベル",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "水流や水圧を操る斬撃",
+    "image": "/images/18.jpg"
+  },
+  {
+    "id": 19,
+    "name": "コヨーテ・スターク",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "霊狼へ分離させた一斉射撃",
+    "image": "/images/19.jpg"
+  },
+  {
+    "id": 20,
+    "name": "井上織姫",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "盾舜六花による『事象の拒絶』",
+    "image": "/images/20.jpg"
+  },
+
+  {
+    "id": 21,
+    "name": "茶渡泰虎",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "巨腕の盾と砲撃で近中距離を制圧",
+    "image": "/images/21.jpg"
+  },
+  {
+    "id": 22,
+    "name": "松本乱菊",
+    "shikai": "灰猫",
+    "bankai": "不明",
+    "ability": "灰となった刃で広範囲を削る",
+    "image": "/images/22.jpg"
+  },
+  {
+    "id": 23,
+    "name": "雛森桃",
+    "shikai": "飛梅",
+    "bankai": "不明",
+    "ability": "炎弾と幻惑を交えた術戦",
+    "image": "/images/23.jpg"
+  },
+  {
+    "id": 24,
+    "name": "吉良イヅル",
+    "shikai": "侘助",
+    "bankai": "不明",
+    "ability": "斬った対象の重さを倍加させる",
+    "image": "/images/24.jpg"
+  },
+  {
+    "id": 25,
+    "name": "檜佐木修兵",
+    "shikai": "風死",
+    "bankai": "不明",
+    "ability": "鎖鎌での拘束と出血誘導",
+    "image": "/images/25.jpg"
+  },
+  {
+    "id": 26,
+    "name": "狛村左陣",
+    "shikai": "天譴",
+    "bankai": "黒縄天譴明王",
+    "ability": "巨人像を顕現させ連動攻撃",
+    "image": "/images/26.jpg"
+  },
+  {
+    "id": 27,
+    "name": "卯ノ花烈",
+    "shikai": "肉雫唼",
+    "bankai": "皆尽",
+    "ability": "腐蝕と治療を使い分ける水刃",
+    "image": "/images/27.jpg"
+  },
+  {
+    "id": 28,
+    "name": "浮竹十四郎",
+    "shikai": "双魚理",
+    "bankai": "不明",
+    "ability": "二刀で霊圧を反射・受け流す",
+    "image": "/images/28.jpg"
+  },
+  {
+    "id": 29,
+    "name": "平子真子",
+    "shikai": "逆撫",
+    "bankai": "不明",
+    "ability": "感覚の反転で敵味方の認識を乱す",
+    "image": "/images/29.jpg"
+  },
+  {
+    "id": 30,
+    "name": "六車拳西",
+    "shikai": "断地風",
+    "bankai": "鐵拳断風",
+    "ability": "真空斬撃と強化打撃で粉砕",
+    "image": "/images/30.jpg"
+  },
+  {
+    "id": 31,
+    "name": "鳳橋楼十郎",
+    "shikai": "金沙羅",
+    "bankai": "金沙羅舞踏団",
+    "ability": "音楽に同調する鞭の舞で攻撃",
+    "image": "/images/31.jpg"
+  },
+  {
+    "id": 32,
+    "name": "矢胴丸リサ",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "長柄武器での間合い制圧と高速戦闘",
+    "image": "/images/32.jpg"
+  },
+  {
+    "id": 33,
+    "name": "藍染惣右介",
+    "shikai": "鏡花水月",
+    "bankai": "不明",
+    "ability": "完全催眠による認識支配",
+    "image": "/images/33.jpg"
+  },
+  {
+    "id": 34,
+    "name": "ノイトラ・ジルガ",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "超硬質の硬度と多腕での連撃",
+    "image": "/images/34.jpg"
+  },
+  {
+    "id": 35,
+    "name": "バラガン・ルイゼンバーン",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "老いと崩壊をもたらす時間の侵蝕",
+    "image": "/images/35.jpg"
+  },
+  {
+    "id": 36,
+    "name": "ザエルアポロ・グランツ",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "改造と解析で能力を無力化",
+    "image": "/images/36.jpg"
+  },
+  {
+    "id": 37,
+    "name": "ネル・トゥ",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "槍術と治癒を併せ持つ高速戦闘",
+    "image": "/images/37.jpg"
+  },
+  {
+    "id": 38,
+    "name": "バンビエッタ・バスターバイン",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "爆散する霊子弾で広域殲滅（E）",
+    "image": "/images/38.jpg"
+  },
+  {
+    "id": 39,
+    "name": "バズビー",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "高熱の炎柱と狙撃（The Heat）",
+    "image": "/images/39.jpg"
+  },
+  {
+    "id": 40,
+    "name": "リジェ・バロ",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "直線貫通の光弾で万物を射抜く（X）",
+    "image": "/images/40.jpg"
+  },
+  {
+    "id": 41,
+    "name": "四楓院夜一",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "瞬歩を極めた高速機動と体術",
+    "image": "/images/41.jpg"
+  },
+  {
+    "id": 42,
+    "name": "志波空鶴",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "花火師としての爆破・支援",
+    "image": "/images/42.jpg"
+  },
+  {
+    "id": 43,
+    "name": "志波岩鷲",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "爆術と頑強な肉体での突撃",
+    "image": "/images/43.jpg"
+  },
+  {
+    "id": 44,
+    "name": "伊勢七緒",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "霊符と鬼道による後方支援",
+    "image": "/images/44.jpg"
+  },
+  {
+    "id": 45,
+    "name": "大前田希千代",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "鈍重だが一撃の重い近接戦闘",
+    "image": "/images/45.jpg"
+  },
+  {
+    "id": 46,
+    "name": "斑目一角",
+    "shikai": "鬼灯丸",
+    "bankai": "龍紋鬼灯丸",
+    "ability": "槍形態での突進と広範囲殲撃",
+    "image": "/images/46.jpg"
+  },
+  {
+    "id": 47,
+    "name": "綾瀬川弓親",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "長柄武器での間合い支配と技巧",
+    "image": "/images/47.jpg"
+  },
+  {
+    "id": 48,
+    "name": "草鹿やちる",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "予測不能な機動と直感的な戦闘",
+    "image": "/images/48.jpg"
+  },
+  {
+    "id": 49,
+    "name": "虎徹勇音",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "治療と支援を主とする回復術",
+    "image": "/images/49.jpg"
+  },
+  {
+    "id": 50,
+    "name": "山田花太郎",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "回復と搬送を得意とする支援能力",
+    "image": "/images/50.jpg"
+  },
+  {
+    "id": 51,
+    "name": "阿近",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "技術開発と工学的支援で部隊を補佐",
+    "image": "/images/51.jpg"
+  },
+  {
+    "id": 52,
+    "name": "銀城空吾",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "完現術による近接強化と斬撃強化",
+    "image": "/images/52.jpg"
+  },
+  {
+    "id": 53,
+    "name": "月島秀九郎",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "過去改変の『ブック・オブ・ジ・エンド』",
+    "image": "/images/53.jpg"
+  },
+  {
+    "id": 54,
+    "name": "石田竜弦",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "滅却師の矢による高精度射撃と医術",
+    "image": "/images/54.jpg"
+  },
+  {
+    "id": 55,
+    "name": "ドン・観音寺",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "正義感溢れる打撃とサポート行動",
+    "image": "/images/55.jpg"
+  },
+  {
+    "id": 56,
+    "name": "コン",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "人工魂魄による高い跳躍力と瞬発力",
+    "image": "/images/56.jpg"
+  },
+  {
+    "id": 57,
+    "name": "雀部長次郎忠息",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "隊務の統率と近接戦での堅実な立ち回り",
+    "image": "/images/57.jpg"
+  },
+  {
+    "id": 58,
+    "name": "東仙要",
+    "shikai": "清虫",
+    "bankai": "閻魔蟋蟀",
+    "ability": "感覚遮断領域で敵を無力化する戦術",
+    "image": "/images/58.jpg"
+  },
+  {
+    "id": 59,
+    "name": "志波海燕",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "変幻自在の戦術と高い統率力",
+    "image": "/images/59.jpg"
+  },
+  {
+    "id": 60,
+    "name": "ヤミー・リヤルゴ",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "憤怒で力を増大させる巨躯の怪力",
+    "image": "/images/60.jpg"
+  },
+  {
+    "id": 61,
+    "name": "アーロニーロ・アルルエリ",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "取り込んだ能力の模倣と多彩な攻撃",
+    "image": "/images/61.jpg"
+  },
+  {
+    "id": 62,
+    "name": "リリネット・ジンジャーバック",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "霊狼召喚と連携射撃による援護",
+    "image": "/images/62.jpg"
+  },
+  {
+    "id": 63,
+    "name": "リルトット・ランパード",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "捕食で霊子を奪う『グラトニー』（F）",
+    "image": "/images/63.jpg"
+  },
+  {
+    "id": 64,
+    "name": "ジゼル・ジュエル",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "血で死体を操る『ゾンビ』（Z）",
+    "image": "/images/64.jpg"
+  },
+  {
+    "id": 65,
+    "name": "ミニーニャ・マカロン",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "怪力と投擲に長けた近接制圧（P）",
+    "image": "/images/65.jpg"
+  },
+  {
+    "id": 66,
+    "name": "カンデイス・キャットニップ",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "雷撃と機動で制圧する『サンダーボルト』（T）",
+    "image": "/images/66.jpg"
+  },
+  {
+    "id": 67,
+    "name": "アスキン・ナックルヴァール",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "致死量操作の『デスディーリング』（D）",
+    "image": "/images/67.jpg"
+  },
+  {
+    "id": 68,
+    "name": "ペルニダ・パルンカジャス",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "強制屈曲の『コンパルソリー』（C）",
+    "image": "/images/68.jpg"
+  },
+  {
+    "id": 69,
+    "name": "ジェラルド・ヴァルキリー",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "奇跡で巨体化・再生する『ミラクル』（M）",
+    "image": "/images/69.jpg"
+  },
+  {
+    "id": 70,
+    "name": "グエナエル・リー",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "存在感を消す『ヴァニッシング・ポイント』（V）",
+    "image": "/images/70.jpg"
+  },
+  {
+    "id": 71,
+    "name": "愛川羅武",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "仮面の軍勢の一員として高い膂力と近接戦闘",
+    "image": "/images/71.jpg"
+  },
+  {
+    "id": 72,
+    "name": "猿柿ひよ里",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "仮面による瞬間的な出力増強と機動戦",
+    "image": "/images/72.jpg"
+  },
+  {
+    "id": 73,
+    "name": "有昭田鉢玄",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "高等鬼道と結界術による守護・拘束",
+    "image": "/images/73.jpg"
+  },
+  {
+    "id": 74,
+    "name": "兵主部一兵衛",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "名を奪い与える黒の術で概念を掌握",
+    "image": "/images/74.jpg"
+  },
+  {
+    "id": 75,
+    "name": "二枚屋王悦",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "浅打の創造者として斬撃と鍛刀技に秀でる",
+    "image": "/images/75.jpg"
+  },
+  {
+    "id": 76,
+    "name": "修多羅千手丸",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "糸と機織りを操り多腕で精密な操作を行う",
+    "image": "/images/76.jpg"
+  },
+  {
+    "id": 77,
+    "name": "麒麟寺天示郎",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "温泉と治療の達人で体力回復と再生を促進",
+    "image": "/images/77.jpg"
+  },
+  {
+    "id": 78,
+    "name": "曳舟桐生",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "霊子の『調理』で生命力と能力を引き出す",
+    "image": "/images/78.jpg"
+  },
+  {
+    "id": 79,
+    "name": "グレミィ・トゥミュー",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "想像を現実化する力で地形や物質を創出",
+    "image": "/images/79.jpg"
+  },
+  {
+    "id": 80,
+    "name": "キルゲ・オピー",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "監獄状の結界と吸収で対象を拘束・無力化",
+    "image": "/images/80.jpg"
+  },
+  {
+    "id": 81,
+    "name": "マスク・ド・マスキュリン",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "声援で強化される怪力と衝撃波の打撃",
+    "image": "/images/81.jpg"
+  },
+  {
+    "id": 82,
+    "name": "ナナナ・ナジャークープ",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "敵の弱点を解析し狙い撃つ監視能力",
+    "image": "/images/82.jpg"
+  },
+  {
+    "id": 83,
+    "name": "ロバート・アキュトロン",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "長距離からの狙撃と連射で急所を射抜く",
+    "image": "/images/83.jpg"
+  },
+  {
+    "id": 84,
+    "name": "BG9",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "機械化された分析と多目的兵装で制圧",
+    "image": "/images/84.jpg"
+  },
+  {
+    "id": 85,
+    "name": "ツァン・トゥ",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "鋼鉄化で防御を高め反撃する近接戦",
+    "image": "/images/85.jpg"
+  },
+  {
+    "id": 86,
+    "name": "ロイド・ロイド",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "対象の姿と力を精密に模倣する",
+    "image": "/images/86.jpg"
+  },
+  {
+    "id": 87,
+    "name": "ロイ・ロイド",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "相手の心を読み込み人格を模倣する",
+    "image": "/images/87.jpg"
+  },
+  {
+    "id": 88,
+    "name": "ゾマリ・ルルー",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "眼で支配の印を刻み対象を操る",
+    "image": "/images/88.jpg"
+  },
+  {
+    "id": 89,
+    "name": "ドルドーニ・アレッサンドロ・デル・ソカッチオ",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "風圧と旋回機動で翻弄する槍術",
+    "image": "/images/89.jpg"
+  },
+  {
+    "id": 90,
+    "name": "毒ヶ峰リルカ",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "対象を玩具化する完現術",
+    "image": "/images/90.jpg"
+  },
+  {
+    "id": 91,
+    "name": "涅ネム",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "改造魂魄による高機動・耐毒戦闘",
+    "image": "/images/91.jpg"
+  },
+  {
+    "id": 92,
+    "name": "久南真子",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "仮面での瞬発強化と空中戦に秀でる",
+    "image": "/images/92.jpg"
+  },
+  {
+    "id": 93,
+    "name": "握菱鉄裁",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "高等鬼道と結界術での防御・拘束",
+    "image": "/images/93.jpg"
+  },
+  {
+    "id": 94,
+    "name": "有沢たつき",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "高い霊感と徒手格闘による護身",
+    "image": "/images/94.jpg"
+  },
+  {
+    "id": 95,
+    "name": "射場鉄左衛門",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "盾と打撃を軸にした堅実な近接戦",
+    "image": "/images/95.jpg"
+  },
+  {
+    "id": 96,
+    "name": "雪緒・ハンス・フォラルルベルナ",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "ゲーム空間を展開し支配する完現術",
+    "image": "/images/96.jpg"
+  },
+  {
+    "id": 97,
+    "name": "ジャッキー・トリスタン",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "汚れで出力を上げる『ダーティ・ブーツ』",
+    "image": "/images/97.jpg"
+  },
+  {
+    "id": 98,
+    "name": "獅子河原萌",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "強運を拳に宿す『ジャックポットナックル』",
+    "image": "/images/98.jpg"
+  },
+  {
+    "id": 99,
+    "name": "エス・ノト",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "恐怖を植え付け行動を阻害する（Fear）",
+    "image": "/images/99.jpg"
+  },
+  {
+    "id": 100,
+    "name": "ペペ・ワキャブラーダ",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "愛で対象を支配する（Love）",
+    "image": "/images/100.jpg"
+  },
+  {
+    "id": 101,
+    "name": "ニャンゾル・ワイゾル",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "風の膜で攻撃を逸らす（The Wind）",
+    "image": "/images/101.jpg"
+  },
+  {
+    "id": 102,
+    "name": "ドリスコール・ベルチ",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "撃破した霊圧を蓄積し強化（Overkill）",
+    "image": "/images/102.jpg"
+  },
+  {
+    "id": 103,
+    "name": "ベレニケ・ガブリエリ",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "問いで精神と言葉を絡め取る（Question）",
+    "image": "/images/103.jpg"
+  },
+  {
+    "id": 104,
+    "name": "ジェローム・ギズバット",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "咆哮で周囲を破砕する（Roar）",
+    "image": "/images/104.jpg"
+  },
+  {
+    "id": 105,
+    "name": "ルピ・アンテノール",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "多数の触腕での多角同時攻撃",
+    "image": "/images/105.jpg"
+  },
+  {
+    "id": 106,
+    "name": "シルッチ・サンダーウィッチ",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "旋刃と糸での遠隔・拘束攻撃",
+    "image": "/images/106.jpg"
+  },
+  {
+    "id": 107,
+    "name": "ガンテンバイン・モスケーダ",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "電撃を纏う拳闘での近接制圧",
+    "image": "/images/107.jpg"
+  },
+  {
+    "id": 108,
+    "name": "シャウロン・クーファン",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "獣爪と分析で冷徹に切り裂く",
+    "image": "/images/108.jpg"
+  },
+  {
+    "id": 109,
+    "name": "エドラド・リオネス",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "炎を纏う強打で正面から粉砕",
+    "image": "/images/109.jpg"
+  },
+  {
+    "id": 110,
+    "name": "イールフォルト・グランツ",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "双剣と高速機動での連撃を得意とする",
+    "image": "/images/110.jpg"
+  },
+  {
+    "id": 111,
+    "name": "ディ・ロイ・リンカー",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "鋭い爪と機動力で切り裂く奇襲戦",
+    "image": "/images/111.jpg"
+  },
+  {
+    "id": 112,
+    "name": "ナキーム・グリンディナ",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "大剣による重い一撃と耐久力",
+    "image": "/images/112.jpg"
+  },
+  {
+    "id": 113,
+    "name": "フィンドール・キャリアス",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "殻を割り進化段階を上げて戦闘力を増す",
+    "image": "/images/113.jpg"
+  },
+  {
+    "id": 114,
+    "name": "エミルー・アパッチ",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "獣性の脚力での蹴撃と連携攻撃",
+    "image": "/images/114.jpg"
+  },
+  {
+    "id": 115,
+    "name": "フランチェスカ・ミラ・ローズ",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "獅子の腕力で豪快な斬打を繰り出す",
+    "image": "/images/115.jpg"
+  },
+  {
+    "id": 116,
+    "name": "シィアン・スンスン",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "蛇の如き軌道で絡め取る鞭撃と毒",
+    "image": "/images/116.jpg"
+  },
+  {
+    "id": 117,
+    "name": "ルドボーン・チルーダ",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "骸骨兵を産み出し軍勢で包囲する",
+    "image": "/images/117.jpg"
+  },
+  {
+    "id": 118,
+    "name": "シャルロッテ・クールホーン",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "花弁の斬撃と毒で華麗に攻め立てる",
+    "image": "/images/118.jpg"
+  },
+  {
+    "id": 119,
+    "name": "ポウ・グリンカジャウ",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "巨躯と質量を活かした圧殺の肉弾戦",
+    "image": "/images/119.jpg"
+  },
+  {
+    "id": 120,
+    "name": "アビラマ・レッダー",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "翼での急降下と風圧弾で翻弄",
+    "image": "/images/120.jpg"
+  },
+  {
+    "id": 121,
+    "name": "ドンドチャッカ・ビルスタン",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "体内から武器を生成し防御と拘束に長ける",
+    "image": "/images/121.jpg"
+  },
+  {
+    "id": 122,
+    "name": "ペッシェ・ガティーシェ",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "粘液で滑走・拘束し奇策で攪乱する",
+    "image": "/images/122.jpg"
+  },
+  {
+    "id": 123,
+    "name": "ワンダーワイス・マルジェラ",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "炎の無効化と異常再生での突進戦",
+    "image": "/images/123.jpg"
+  },
+  {
+    "id": 124,
+    "name": "テスラ・リンドクルツ",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "鋭い鎌肢での拘束と補助戦",
+    "image": "/images/124.jpg"
+  },
+  {
+    "id": 125,
+    "name": "ニルゲ・パルドゥック",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "鎖と大鉈で獰猛に薙ぎ払う",
+    "image": "/images/125.jpg"
+  },
+  {
+    "id": 126,
+    "name": "シャオロン・クーファン",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "冷静な間合い管理と鋭い爪撃",
+    "image": "/images/126.jpg"
+  },
+  {
+    "id": 127,
+    "name": "虎徹清音",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "機動力と連携で支援に徹する",
+    "image": "/images/127.jpg"
+  },
+  {
+    "id": 128,
+    "name": "小椿仙太郎",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "突撃主体の剣技と高い士気で支援",
+    "image": "/images/128.jpg"
+  },
+  {
+    "id": 129,
+    "name": "伊江村八十千和",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "救護と指揮に長けた四番隊の調整役",
+    "image": "/images/129.jpg"
+  },
+  {
+    "id": 130,
+    "name": "浅野啓吾",
+    "shikai": "不明",
+    "bankai": "不明",
+    "ability": "高い霊感と粘り強さで仲間を支える",
+    "image": "/images/130.jpg"
+  }
+]
